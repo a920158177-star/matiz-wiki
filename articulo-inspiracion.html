@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dónde encontrar inspiración y cómo usarla | Matiz</title>
+  <meta name="description" content="Mirar el trabajo de otras personas ayuda a tener ideas, siempre que lo uses para inspirarte y no para copiar.">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="buscador.js" defer></script>
+  <script src="navegacion.js" defer></script>
+</head>
+<body id="top">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg mz-navbar" aria-label="Principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+              <ul class="dropdown-menu mz-dropdown">
+                <li><a class="dropdown-item" href="categorias.html">Ver todas las categorías</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="articulo.html">Color</a></li><li><a class="dropdown-item" href="articulo-tipografia.html">Tipografía</a></li><li><a class="dropdown-item" href="articulo-ui.html">Interfaces UI/UX</a></li><li><a class="dropdown-item" href="articulo-herramientas.html">Herramientas</a></li><li><a class="dropdown-item" href="articulo-inspiracion.html">Inspiración</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+          </ul>
+          <form class="search" role="search">
+            <label class="sr" for="q">Buscar en la wiki</label>
+            <input id="q" name="q" type="search" placeholder="Buscar en la wiki">
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="wrap"><p class="search-msg" id="msg" role="status"></p></div>
+  </header>
+
+  <main class="wrap" id="contenido">
+    <div class="page-head">
+      <a class="back" href="categorias.html">← Volver a categorías</a>
+    </div>
+    <div class="layout art-layout">
+      <article>
+        <h1>Dónde encontrar inspiración y cómo usarla</h1>
+        <p class="meta">Inspiración · 3 min de lectura</p>
+        <button type="button" class="guardar" id="guardar" aria-pressed="false"><span class="cor" aria-hidden="true">♡</span> <span class="txt">Guardar artículo</span></button>
+        <img class="hero-img" src="imagenes/cat-inspiracion.svg" alt="Ilustración de una estrella" width="600" height="300">
+        <p class="mz-lead">Mirar el trabajo de otras personas ayuda a tener ideas, siempre que lo uses para inspirarte y no para copiar.</p>
+        <h2 id="donde">Dónde buscar</h2>
+        <p><a href="https://www.pinterest.com" target="_blank" rel="noopener">Pinterest</a> sirve para guardar referencias en tableros. <a href="https://www.behance.net" target="_blank" rel="noopener">Behance</a> y <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a> muestran proyectos completos de diseñadoras y diseñadores de todo el mundo.</p>
+        <h2 id="moodboard">Arma un moodboard</h2>
+        <p>Reúne imágenes, colores y tipografías que te gusten en un solo tablero. Con él es más fácil decidir el estilo de tu proyecto y explicarlo a otras personas.</p>
+        <h2 id="propio">Hazlo tuyo</h2>
+        <p>Fíjate en por qué te gusta una referencia: el color, el orden o la tipografía. Toma esa idea y combínala con tu propio estilo.</p>
+        <div class="note"><strong>En Matiz:</strong> El estilo de Matiz nació de un tablero de flores de cerezo en tonos rosa, amarillo y azul.</div>
+        <nav class="pager" aria-label="Más artículos"><a class="prev" href="articulo-herramientas.html"><small>← Anterior</small><span>Herramientas gratuitas para empezar a diseñar</span></a><span></span></nav>
+      </article>
+
+      <aside class="side sticky" aria-label="Contenido relacionado">
+        <h2>En este artículo</h2>
+        <ul><li><a href="#donde">Dónde buscar</a></li><li><a href="#moodboard">Arma un moodboard</a></li><li><a href="#propio">Hazlo tuyo</a></li></ul>
+        <h2 class="rel-title">Relacionados</h2>
+        <a class="mini" href="articulo.html"><img src="imagenes/cat-color.svg" alt="Ilustración de una gota de color" width="600" height="300"><span>Cómo elegir una paleta de color para tu proyecto</span></a>
+        <a class="mini" href="articulo-ui.html"><img src="imagenes/cat-ui.svg" alt="Ilustración de una interfaz con retícula" width="600" height="300"><span>Primeros pasos para diseñar una interfaz</span></a>
+      </aside>
+    </div>
+  </main>
+  <div class="wrap subir-wrap"><a class="subir" href="#top">↑ Volver arriba</a></div>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+      <ul>
+        <li><a href="recursos.html">Recursos multimedia</a></li>
+        <li><a href="acerca.html">Acerca de</a></li>
+        <li><a href="acerca.html#creditos">Créditos</a></li>
+      </ul>
+      <small>© 2026 Matiz. Wiki para estudiantes de diseño.</small>
+    </div>
+  </footer>
+</body>
+</html>

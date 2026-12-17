@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo elegir una paleta de color para tu proyecto | Matiz</title>
+  <meta name="description" content="Una buena paleta da identidad a un proyecto y hace que la información se lea con facilidad. Antes de elegir colores, define para quién diseñas y qué quieres transmitir.">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="buscador.js" defer></script>
+  <script src="navegacion.js" defer></script>
+</head>
+<body id="top">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg mz-navbar" aria-label="Principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+              <ul class="dropdown-menu mz-dropdown">
+                <li><a class="dropdown-item" href="categorias.html">Ver todas las categorías</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="articulo.html">Color</a></li><li><a class="dropdown-item" href="articulo-tipografia.html">Tipografía</a></li><li><a class="dropdown-item" href="articulo-ui.html">Interfaces UI/UX</a></li><li><a class="dropdown-item" href="articulo-herramientas.html">Herramientas</a></li><li><a class="dropdown-item" href="articulo-inspiracion.html">Inspiración</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+          </ul>
+          <form class="search" role="search">
+            <label class="sr" for="q">Buscar en la wiki</label>
+            <input id="q" name="q" type="search" placeholder="Buscar en la wiki">
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="wrap"><p class="search-msg" id="msg" role="status"></p></div>
+  </header>
+
+  <main class="wrap" id="contenido">
+    <div class="page-head">
+      <a class="back" href="categorias.html">← Volver a categorías</a>
+    </div>
+    <div class="layout art-layout">
+      <article>
+        <h1>Cómo elegir una paleta de color para tu proyecto</h1>
+        <p class="meta">Color · 4 min de lectura</p>
+        <button type="button" class="guardar" id="guardar" aria-pressed="false"><span class="cor" aria-hidden="true">♡</span> <span class="txt">Guardar artículo</span></button>
+        <img class="hero-img" src="imagenes/cat-color.svg" alt="Ilustración de una gota de color" width="600" height="300">
+        <p class="mz-lead">Una buena paleta da identidad a un proyecto y hace que la información se lea con facilidad. Antes de elegir colores, define para quién diseñas y qué quieres transmitir.</p>
+        <h2 id="base">Empieza por un color base</h2>
+        <p>Escoge un color principal que represente a tu proyecto. Después suma dos o tres colores de apoyo que combinen con él y un neutro para los fondos.</p><p>Una paleta corta es más fácil de usar: cada color tiene un trabajo claro y la página se ve ordenada.</p>
+        <h2 id="proporcion">Reparte los colores</h2>
+        <p>Una guía práctica es la regla 60-30-10: el 60 % para el color dominante, el 30 % para el secundario y el 10 % para los acentos, como botones y enlaces.</p>
+        <h2 id="contraste">Revisa el contraste</h2>
+        <p>El texto debe leerse bien sobre su fondo. Las pautas de accesibilidad WCAG piden una relación de contraste de al menos 4.5:1 para texto normal y 3:1 para texto grande. Prueba tus combinaciones con una herramienta de contraste antes de darlas por buenas.</p>
+        <div class="note"><strong>En Matiz:</strong> Matiz usa Almond Milk (#FFFBFB), Warm Amber (#FFD447), Cloudline (#6CA2FB) y Sunset Bloom (#EE5781), con texto en tinta (#1D2440) para que todo contraste bien.</div>
+        <nav class="pager" aria-label="Más artículos"><span></span><a class="next" href="articulo-tipografia.html"><small>Siguiente →</small><span>Cómo combinar tipografías sin perderte</span></a></nav>
+      </article>
+
+      <aside class="side sticky" aria-label="Contenido relacionado">
+        <h2>En este artículo</h2>
+        <ul><li><a href="#base">Empieza por un color base</a></li><li><a href="#proporcion">Reparte los colores</a></li><li><a href="#contraste">Revisa el contraste</a></li></ul>
+        <h2 class="rel-title">Relacionados</h2>
+        <a class="mini" href="articulo-tipografia.html"><img src="imagenes/cat-tipografia.svg" alt="Ilustración de la letra T" width="600" height="300"><span>Cómo combinar tipografías sin perderte</span></a>
+        <a class="mini" href="articulo-ui.html"><img src="imagenes/cat-ui.svg" alt="Ilustración de una interfaz con retícula" width="600" height="300"><span>Primeros pasos para diseñar una interfaz</span></a>
+      </aside>
+    </div>
+  </main>
+  <div class="wrap subir-wrap"><a class="subir" href="#top">↑ Volver arriba</a></div>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+      <ul>
+        <li><a href="recursos.html">Recursos multimedia</a></li>
+        <li><a href="acerca.html">Acerca de</a></li>
+        <li><a href="acerca.html#creditos">Créditos</a></li>
+      </ul>
+      <small>© 2026 Matiz. Wiki para estudiantes de diseño.</small>
+    </div>
+  </footer>
+</body>
+</html>

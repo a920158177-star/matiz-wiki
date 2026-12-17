@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo combinar tipografías sin perderte | Matiz</title>
+  <meta name="description" content="La tipografía es gran parte del carácter de una página. Con dos fuentes bien elegidas puedes lograr un diseño elegante y fácil de leer.">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="buscador.js" defer></script>
+  <script src="navegacion.js" defer></script>
+</head>
+<body id="top">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg mz-navbar" aria-label="Principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+              <ul class="dropdown-menu mz-dropdown">
+                <li><a class="dropdown-item" href="categorias.html">Ver todas las categorías</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="articulo.html">Color</a></li><li><a class="dropdown-item" href="articulo-tipografia.html">Tipografía</a></li><li><a class="dropdown-item" href="articulo-ui.html">Interfaces UI/UX</a></li><li><a class="dropdown-item" href="articulo-herramientas.html">Herramientas</a></li><li><a class="dropdown-item" href="articulo-inspiracion.html">Inspiración</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+          </ul>
+          <form class="search" role="search">
+            <label class="sr" for="q">Buscar en la wiki</label>
+            <input id="q" name="q" type="search" placeholder="Buscar en la wiki">
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="wrap"><p class="search-msg" id="msg" role="status"></p></div>
+  </header>
+
+  <main class="wrap" id="contenido">
+    <div class="page-head">
+      <a class="back" href="categorias.html">← Volver a categorías</a>
+    </div>
+    <div class="layout art-layout">
+      <article>
+        <h1>Cómo combinar tipografías sin perderte</h1>
+        <p class="meta">Tipografía · 4 min de lectura</p>
+        <button type="button" class="guardar" id="guardar" aria-pressed="false"><span class="cor" aria-hidden="true">♡</span> <span class="txt">Guardar artículo</span></button>
+        <img class="hero-img" src="imagenes/cat-tipografia.svg" alt="Ilustración de la letra T" width="600" height="300">
+        <p class="mz-lead">La tipografía es gran parte del carácter de una página. Con dos fuentes bien elegidas puedes lograr un diseño elegante y fácil de leer.</p>
+        <h2 id="combinar">Combina una con carácter y una neutra</h2>
+        <p>Una fórmula que funciona es usar una fuente con personalidad para los títulos y una sans serif limpia para el texto. El contraste entre ambas da interés sin cansar la vista.</p>
+        <h2 id="jerarquia">Define una jerarquía</h2>
+        <p>Decide con anticipación cómo se verán el título principal, los subtítulos, el párrafo introductorio y el cuerpo de texto. Mantén esos estilos iguales en todas las páginas para que el lector sepa qué es lo más importante.</p>
+        <h2 id="legibilidad">Cuida la legibilidad</h2>
+        <p>Alinea el texto a la izquierda, usa un interlineado cercano a 1.5 y mantén las líneas entre 60 y 75 caracteres. Deja espacio entre el título y el texto, y más espacio todavía entre secciones.</p>
+        <div class="note"><strong>En Matiz:</strong> Matiz combina DM Serif Display para los títulos con DM Sans para el texto, ambas gratuitas en Google Fonts.</div>
+        <nav class="pager" aria-label="Más artículos"><a class="prev" href="articulo.html"><small>← Anterior</small><span>Cómo elegir una paleta de color para tu proyecto</span></a><a class="next" href="articulo-ui.html"><small>Siguiente →</small><span>Primeros pasos para diseñar una interfaz</span></a></nav>
+      </article>
+
+      <aside class="side sticky" aria-label="Contenido relacionado">
+        <h2>En este artículo</h2>
+        <ul><li><a href="#combinar">Combina una con carácter y una neutra</a></li><li><a href="#jerarquia">Define una jerarquía</a></li><li><a href="#legibilidad">Cuida la legibilidad</a></li></ul>
+        <h2 class="rel-title">Relacionados</h2>
+        <a class="mini" href="articulo.html"><img src="imagenes/cat-color.svg" alt="Ilustración de una gota de color" width="600" height="300"><span>Cómo elegir una paleta de color para tu proyecto</span></a>
+        <a class="mini" href="articulo-ui.html"><img src="imagenes/cat-ui.svg" alt="Ilustración de una interfaz con retícula" width="600" height="300"><span>Primeros pasos para diseñar una interfaz</span></a>
+      </aside>
+    </div>
+  </main>
+  <div class="wrap subir-wrap"><a class="subir" href="#top">↑ Volver arriba</a></div>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+      <ul>
+        <li><a href="recursos.html">Recursos multimedia</a></li>
+        <li><a href="acerca.html">Acerca de</a></li>
+        <li><a href="acerca.html#creditos">Créditos</a></li>
+      </ul>
+      <small>© 2026 Matiz. Wiki para estudiantes de diseño.</small>
+    </div>
+  </footer>
+</body>
+</html>

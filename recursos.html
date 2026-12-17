@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursos multimedia | Matiz</title>
+  <meta name="description" content="Galería de las ilustraciones y el logotipo de Matiz.">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="buscador.js" defer></script>
+  <script src="navegacion.js" defer></script>
+</head>
+<body id="top">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg mz-navbar" aria-label="Principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+              <ul class="dropdown-menu mz-dropdown">
+                <li><a class="dropdown-item" href="categorias.html">Ver todas las categorías</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="articulo.html">Color</a></li><li><a class="dropdown-item" href="articulo-tipografia.html">Tipografía</a></li><li><a class="dropdown-item" href="articulo-ui.html">Interfaces UI/UX</a></li><li><a class="dropdown-item" href="articulo-herramientas.html">Herramientas</a></li><li><a class="dropdown-item" href="articulo-inspiracion.html">Inspiración</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+          </ul>
+          <form class="search" role="search">
+            <label class="sr" for="q">Buscar en la wiki</label>
+            <input id="q" name="q" type="search" placeholder="Buscar en la wiki">
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="wrap"><p class="search-msg" id="msg" role="status"></p></div>
+  </header>
+
+  <main class="wrap" id="contenido">
+    <div class="page-head">
+      <a class="back" href="index.html">← Volver al inicio</a>
+      <h1>Recursos multimedia</h1>
+      <p class="mz-lead">Estas son las ilustraciones de Matiz. Elige una para verla en grande y pasa de una a otra con los botones Anterior y Siguiente.</p>
+    </div>
+    <section class="galeria" id="galeria" aria-label="Galería">
+        <article class="recurso">
+          <img class="contain" src="imagenes/hero-petalos.svg" alt="Cuatro pétalos de colores: amarillo, azul, rosa y rosa claro" width="600" height="300">
+          <div class="cuerpo"><h3>Pétalos del inicio</h3><p>Ilustración animada de la página de inicio.</p><a class="mz-btn-sm" href="#ver-petalos">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img src="imagenes/cat-color.svg" alt="Ilustración de una gota de color" width="600" height="300">
+          <div class="cuerpo"><h3>Color</h3><p>Ilustración de la categoría Color.</p><a class="mz-btn-sm" href="#ver-color">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img src="imagenes/cat-tipografia.svg" alt="Ilustración de la letra T" width="600" height="300">
+          <div class="cuerpo"><h3>Tipografía</h3><p>Ilustración de la categoría Tipografía.</p><a class="mz-btn-sm" href="#ver-tipografia">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img src="imagenes/cat-ui.svg" alt="Ilustración de una interfaz con retícula" width="600" height="300">
+          <div class="cuerpo"><h3>Interfaces UI/UX</h3><p>Ilustración de la categoría Interfaces.</p><a class="mz-btn-sm" href="#ver-ui">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img src="imagenes/cat-herramientas.svg" alt="Ilustración de una herramienta" width="600" height="300">
+          <div class="cuerpo"><h3>Herramientas</h3><p>Ilustración de la categoría Herramientas.</p><a class="mz-btn-sm" href="#ver-herramientas">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img src="imagenes/cat-inspiracion.svg" alt="Ilustración de una estrella" width="600" height="300">
+          <div class="cuerpo"><h3>Inspiración</h3><p>Ilustración de la categoría Inspiración.</p><a class="mz-btn-sm" href="#ver-inspiracion">Ver en grande</a></div>
+        </article>
+        <article class="recurso">
+          <img class="contain" src="imagenes/logo.svg" alt="Logotipo de Matiz: círculo rosa con centro amarillo" width="600" height="300">
+          <div class="cuerpo"><h3>Logotipo de Matiz</h3><p>Flor de Matiz, usada también como favicon.</p><a class="mz-btn-sm" href="#ver-logo">Ver en grande</a></div>
+        </article>
+    </section>
+    <div class="visor" id="ver-petalos" role="dialog" aria-modal="true" aria-labelledby="t-petalos">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/hero-petalos.svg" alt="Cuatro pétalos de colores: amarillo, azul, rosa y rosa claro">
+        <h2 id="t-petalos">Pétalos del inicio</h2>
+        <p>Ilustración animada de la página de inicio. Formato SVG · 440 × 440 px · 8.0 KB.</p>
+        <div class="visor-nav"><a href="#ver-logo">← Anterior</a><a href="#ver-color">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-color" role="dialog" aria-modal="true" aria-labelledby="t-color">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/cat-color.svg" alt="Ilustración de una gota de color">
+        <h2 id="t-color">Color</h2>
+        <p>Ilustración de la categoría Color. Formato SVG · 600 × 300 px · 8.1 KB.</p>
+        <div class="visor-nav"><a href="#ver-petalos">← Anterior</a><a href="#ver-tipografia">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-tipografia" role="dialog" aria-modal="true" aria-labelledby="t-tipografia">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/cat-tipografia.svg" alt="Ilustración de la letra T">
+        <h2 id="t-tipografia">Tipografía</h2>
+        <p>Ilustración de la categoría Tipografía. Formato SVG · 600 × 300 px · 8.2 KB.</p>
+        <div class="visor-nav"><a href="#ver-color">← Anterior</a><a href="#ver-ui">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-ui" role="dialog" aria-modal="true" aria-labelledby="t-ui">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/cat-ui.svg" alt="Ilustración de una interfaz con retícula">
+        <h2 id="t-ui">Interfaces UI/UX</h2>
+        <p>Ilustración de la categoría Interfaces. Formato SVG · 600 × 300 px · 8.2 KB.</p>
+        <div class="visor-nav"><a href="#ver-tipografia">← Anterior</a><a href="#ver-herramientas">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-herramientas" role="dialog" aria-modal="true" aria-labelledby="t-herramientas">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/cat-herramientas.svg" alt="Ilustración de una herramienta">
+        <h2 id="t-herramientas">Herramientas</h2>
+        <p>Ilustración de la categoría Herramientas. Formato SVG · 600 × 300 px · 8.2 KB.</p>
+        <div class="visor-nav"><a href="#ver-ui">← Anterior</a><a href="#ver-inspiracion">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-inspiracion" role="dialog" aria-modal="true" aria-labelledby="t-inspiracion">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/cat-inspiracion.svg" alt="Ilustración de una estrella">
+        <h2 id="t-inspiracion">Inspiración</h2>
+        <p>Ilustración de la categoría Inspiración. Formato SVG · 600 × 300 px · 8.2 KB.</p>
+        <div class="visor-nav"><a href="#ver-herramientas">← Anterior</a><a href="#ver-logo">Siguiente →</a></div>
+      </div>
+    </div>
+    <div class="visor" id="ver-logo" role="dialog" aria-modal="true" aria-labelledby="t-logo">
+      <div class="visor-caja">
+        <a class="cerrar" href="#galeria">✕ Cerrar</a>
+        <img src="imagenes/logo.svg" alt="Logotipo de Matiz: círculo rosa con centro amarillo">
+        <h2 id="t-logo">Logotipo de Matiz</h2>
+        <p>Flor de Matiz, usada también como favicon. Formato SVG · 32 × 32 px · 7.7 KB.</p>
+        <div class="visor-nav"><a href="#ver-inspiracion">← Anterior</a><a href="#ver-petalos">Siguiente →</a></div>
+      </div>
+    </div>
+  </main>
+  <div class="wrap subir-wrap"><a class="subir" href="#top">↑ Volver arriba</a></div>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#ee5781"/><circle cx="16" cy="16" r="5" fill="#ffd447"/></svg> Matiz</a>
+      <ul>
+        <li><a href="recursos.html">Recursos multimedia</a></li>
+        <li><a href="acerca.html">Acerca de</a></li>
+        <li><a href="acerca.html#creditos">Créditos</a></li>
+      </ul>
+      <small>© 2026 Matiz. Wiki para estudiantes de diseño.</small>
+    </div>
+  </footer>
+</body>
+</html>
